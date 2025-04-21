@@ -1,0 +1,16 @@
+.claude
+AGENTS.md
+__pycache__
+*.pyc
+CLAUDE.md
+plans/
+*.log
+__pycache__/
+.env
+*.log
+dist/
+*.sqlite3
+node_modules/
+build/
+coverage/
+*.py[cod]
